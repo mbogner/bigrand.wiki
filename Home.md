@@ -1,1 +1,1 @@
-Welcome to the bigrand wiki!
+This project has no wiki at the moment. Everything goes into the [README.md](https://github.com/mbogner/bigrand/blob/develop/README.md).
